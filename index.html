@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turma do Saber</title>
+<meta name="claude:search" content="Demonstração de site para vender aulas de reforço escolar on-line, com catálogo de cursos por matéria e série, compra por Pix ou cartão simulada e liberação automática do curso. Tem áreas separadas para aluno assistir às aulas e fazer atividades, para professor publicar aulas e exercícios, e para o dono acompanhar vendas, cursos e alunos. Visual alegre de escola em amarelo e azul, com lousa, lápis e caderno pautado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#inicio" aria-label="Turma do Saber, início">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 30L26 10l6 6-20 20H6z" fill="#ffc62e" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M26 10l3-3a3 3 0 0 1 4 0l2 2a3 3 0 0 1 0 4l-3 3" fill="#ff5d6c" stroke="currentColor" stroke-width="2.5"/><path d="M6 30v6h6" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+    <span>Turma do Saber</span>
+  </a>
+  <nav class="links" aria-label="Principal">
+    <a href="#cursos">Cursos</a>
+    <a href="#como">Como funciona</a>
+    <a href="#alunos">Alunos</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <div class="nav-act" id="navAct"></div>
+</header>
+
+<main id="site">
+  <section class="hero">
+    <div class="hero-in">
+      <div class="hero-txt">
+        <h1>Reforço escolar on-line, no ritmo de cada aluno</h1>
+        <p class="lead">Aulas curtas em vídeo, atividades corrigidas na hora e professores de verdade, do 1º ano ao Ensino Médio. Pagou, o curso libera na mesma hora.</p>
+        <div class="cta">
+          <a class="btn" href="#cursos">Ver cursos</a>
+          <button class="btn alt" type="button" data-login="aluno">Já sou aluno</button>
+        </div>
+        <ul class="facts">
+          <li><b>Pix ou cartão</b>em até 6x</li>
+          <li><b>Acesso imediato</b>após o pagamento</li>
+          <li><b>Celular ou computador</b></li>
+        </ul>
+      </div>
+      <div class="hero-art">
+        <svg viewBox="0 0 560 440" aria-hidden="true" id="heroSvg"></svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="cursos">
+    <div class="wrap">
+      <div class="head-row">
+        <h2>Cursos disponíveis</h2>
+        <div class="filters" id="catFilters"></div>
+      </div>
+      <div class="grid-courses" id="catalog"></div>
+    </div>
+  </section>
+
+  <section class="band paper" id="como">
+    <div class="wrap">
+      <h2>Como funciona</h2>
+      <ol class="steps">
+        <li><span class="num">1</span><svg viewBox="0 0 64 64"><rect x="8" y="10" width="48" height="40" rx="6" fill="#2952e3"/><rect x="14" y="16" width="16" height="12" rx="2" fill="#ffc62e"/><rect x="34" y="16" width="16" height="12" rx="2" fill="#fff"/><rect x="14" y="32" width="16" height="12" rx="2" fill="#fff"/><rect x="34" y="32" width="16" height="12" rx="2" fill="#ff5d6c"/></svg><b>Escolha o curso</b><span>Filtre por matéria e série e veja as aulas antes de comprar.</span></li>
+        <li><span class="num">2</span><svg viewBox="0 0 64 64"><rect x="6" y="14" width="52" height="34" rx="6" fill="#ffc62e"/><rect x="6" y="22" width="52" height="7" fill="#1d2340"/><rect x="12" y="36" width="18" height="5" rx="2" fill="#fff"/></svg><b>Pague com Pix ou cartão</b><span>O Pix é confirmado em segundos; no cartão, parcele em até 6x.</span></li>
+        <li><span class="num">3</span><svg viewBox="0 0 64 64"><rect x="6" y="10" width="52" height="34" rx="6" fill="#ff5d6c"/><path d="M27 19v16l13-8z" fill="#fff"/><rect x="10" y="50" width="44" height="5" rx="2.5" fill="#e6e2d3"/><rect x="10" y="50" width="26" height="5" rx="2.5" fill="#22b07d"/></svg><b>Estude e pratique</b><span>O curso aparece na sua área na hora, com vídeos, atividades e progresso.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" id="alunos">
+    <div class="wrap">
+      <h2>Quem estuda com a gente</h2>
+      <p class="sub">Espaço para fotos reais dos alunos, com autorização dos responsáveis. Nesta demonstração, usamos ilustrações.</p>
+      <div class="polaroids" id="gallery"></div>
+    </div>
+  </section>
+
+  <section class="band paper" id="duvidas">
+    <div class="wrap two">
+      <div>
+        <h2>Dúvidas frequentes</h2>
+        <p>Não encontrou sua resposta? Fale com a gente pelo WhatsApp (11) 95555-0123.</p>
+      </div>
+      <div class="faq">
+        <details open><summary>Quanto tempo tenho de acesso ao curso?</summary><p>12 meses a partir da compra, com quantas repetições das aulas quiser.</p></details>
+        <details><summary>Como recebo o acesso depois de pagar?</summary><p>Assim que o pagamento é aprovado, o curso aparece na área do aluno. Você também recebe um e-mail de confirmação.</p></details>
+        <details><summary>Posso tirar dúvidas com o professor?</summary><p>Sim. Cada aula tem um espaço de perguntas, respondido pelo professor em até dois dias úteis.</p></details>
+        <details><summary>Posso pedir reembolso?</summary><p>Sim, em até 7 dias após a compra, conforme o Código de Defesa do Consumidor.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="wrap foot-grid">
+      <div><b>Turma do Saber</b><span>Reforço escolar on-line</span></div>
+      <div><span>WhatsApp (11) 95555-0123</span><span>contato@turmadosaber.exemplo</span></div>
+      <div><button class="link" type="button" data-login="professor">Sou professor</button><button class="link" type="button" data-login="admin">Administração</button></div>
+    </div>
+    <p class="demo-note wrap">Versão de demonstração: o nome é provisório, cursos, preços e pessoas são fictícios, nenhum pagamento é processado e os dados ficam salvos só neste navegador.</p>
+  </footer>
+</main>
+
+<main id="area" hidden></main>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" type="button" id="modalClose" aria-label="Fechar">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
